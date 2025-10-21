@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Palermo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="navbar">
+   
+    <div class="text">LEKTIA</div>
+    <nav class="nav-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+     <div class="logo">
+      <img src="imagenes/logoo.png" width="30px" height="30px" alt="">
+    </div>
+    <div class="menu-icon" id="menuIcon">&#9776;</div>
+
+    <!-- Menú flotante -->
+    <div class="dropdown-menu" id="dropdownMenu">
+      <a href="login.html">Iniciar sesión</a>
+      <a href="registro.html">Registrarse</a>
+    </div>
+  </header>
+
+  
+  
+ <center>
+  <div class="encabezado">
+    <h1>BIBLIOTECA COLEGIO TECNICO PALERMO</h1>
+    <h3> El conocimiento crece cuando lo compartimos de manera organizada y accesible. <br>
+       "Biblioteca digital: aprendizaje al alcance de todos.</h3>
+  </div>
+
+  <!-- Sección principal -->
+
+  <section class="servicios" id="servicios">
+    <div class="s">
+      <h2>Servicios</h2>
+      </div>
+    <div class="opcion1">
+      <img src="imagenes/libros.png" alt="Consultar libros">
+      <p>Consultar<br>libros</p>
+    </div>
+    <div class="opcion2">
+      <img src="imagenes/prestamos.png" alt="Préstamos">
+      <p>Préstamos</p>
+    </div>
+    <div class="opcion3">
+      <img src="imagenes/novedades.png" alt="Novedades">
+      <p>Novedades</p>
+    </div>
+  </section>
+</center>
+  <!-- Sección Nosotros -->
+  <section class="info" id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      La Biblioteca Palermo es un espacio educativo dedicado a fomentar la lectura,
+      el aprendizaje y el acceso a la información. Nuestro objetivo es ofrecer a
+      estudiantes y docentes recursos físicos y digitales para su desarrollo académico.
+    </p>
+  </section>
+
+ 
+  
+
+  <!-- Footer -->
+  <footer class="footer" id="contacto">
+    <div class="footer-container">
+     
+      <div>
+        <h3>Contacto</h3>
+        <p>
+Cra. 23 #49-37, Teusaquillo, Bogotá <br>
+          biblioteca@palermo.edu.co <br>
+          +57 302 4068705
+
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Biblioteca Palermo - Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mostrar / ocultar menú flotante
+    const menuIcon = document.getElementById('menuIcon');
+    const dropdownMenu = document.getElementById('dropdownMenu');
+
+    menuIcon.addEventListener('click', () => {
+      dropdownMenu.classList.toggle('show');
+    });
+
+    // Cierra el menú si se hace clic fuera
+    document.addEventListener('click', (event) => {
+      if (!menuIcon.contains(event.target) && !dropdownMenu.contains(event.target)) {
+        dropdownMenu.classList.remove('show');
+      }
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+     <style type="text/css">
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+}
+
+/* --- Barra de navegación --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #7D6D5C;
+  padding: 15px 40px;
+  color: #fff;
+  position: relative;
+}
+
+.text {
+  font-weight: bold;
+  font-size: 18px;
+  position: relative;
+  left: 30px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.menu-icon {
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* --- Menú flotante --- */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 60px;
+  right: 40px;
+  background-color: #fff;
+  border: 2px solid #9b6b46;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 160px;
+  z-index: 10;
+}
+
+.dropdown-menu a {
+  display: block;
+  text-decoration: none;
+  color: #9b6b46;
+  padding: 10px 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f3e2d0;
+}
+
+.dropdown-menu.show {
+  display: block;
+}
+
+
+.logo {
+
+  position: relative;
+  top: 10%;
+  bottom: 70px;
+}
+
+.encabezado {
+  background-image: url(imagenes/banner.png);
+  width: 100%;
+  height: 300px;
+  position: relative;
+  align-items: center;
+  
+}
+.encabezado h1 {
+font-size: 50px ;
+text-shadow: 3px 3px 5px black;
+color: #f2f2f2;
+top: 70px;
+position:relative;
+}
+.encabezado h3 {
+  font-size: 30px;
+  color:#f2f2f2;
+  top: 100px;
+  position: relative;
+  text-shadow: 3px 3px 5px black;
+}
+/*servicios*/
+
+
+.s h2 {
+  left: 349px;
+  position: relative;
+  color: #3b2a1f;
+
+  
+}
+.servicios {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+  gap: 40px;
+  top: 30%;
+  left: 50px;
+}
+
+.opcion1 {
+  background-color: #856C54;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  text-align: center;
+  padding: 50px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+  top: 100px;
+  left: -80px;
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.opcion1:hover {
+  transform: scale(1.05);
+}
+
+.opcion1 img {
+  width: 130px;
+  height: 130px;
+  bottom: 30px;
+  left: -15px;
+  position: relative;
+}
+
+.opcion1 p {
+  color: #f2f2f2;
+  font-weight: bold;
+  margin-top: 2px;
+  position: relative;
+  bottom: 40px;
+  text-shadow: 3px 3px 5px black;
+}
+
+
+.opcion2 {
+  background-color: #856C54;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  text-align: center;
+  padding: 50px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+  top: 100px;
+  left: -80px;
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.opcion2:hover {
+  transform: scale(1.05);
+}
+
+.opcion2 img {
+  width: 110px;
+  height: 110px;
+  bottom: 30px;
+  left: -15px;
+  position: relative;
+}
+
+.opcion2 p {
+  color: #f2f2f2;
+  font-weight: bold;
+  position: relative;
+  top: -10px;
+  text-shadow: 3px 3px 5px black;
+}
+
+
+.opcion3 {
+  background-color: #856C54;
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  text-align: center;
+  padding: 50px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+  top: 100px;
+  left: -80px;
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.opcion3:hover {
+  transform: scale(1.05);
+}
+
+.opcion3 img {
+  width: 130px;
+  height: 130px;
+  bottom: 30px;
+  left: -15px;
+  position: relative;
+}
+
+.opcion3 p {
+  color: #f2f2f2;
+  font-weight: bold;
+  margin-top: 2px;
+  position: relative;
+  bottom: 40px;
+  text-shadow: 3px 3px 5px black;
+}
+
+/* --- Secciones info --- */
+.info {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+  top: 250px;
+}
+
+.info h2 {
+  color: #5a3215;
+  margin-bottom: 15px;
+  margin-top: 50px;
+}
+
+.info p {
+  color: #3b2a1f;
+  line-height: 1.6;
+  font-size: 20px;
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: #856C54;
+  color: #fff;
+  padding: 40px 20px 10px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.footer-container h3 {
+  margin-bottom: 10px;
+    right: 200%;
+  position: relative;
+}
+
+.footer-container p {
+  font-size: 14px;
+  line-height: 1.5;
+  right: 200%;
+  position: relative;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #ffffff33;
+  padding-top: 10px;
+  font-size: 13px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .dropdown-menu {
+    right: 20px;
+    top: 55px;
+  }
+
+  .servicios {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
